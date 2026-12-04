@@ -136,7 +136,7 @@ const RES={'1B':{l:'単打',s:'安',hit:1,ab:1},'2B':{l:'二塁打',s:'二',hit:
 'SH':{l:'犠打',s:'犠',sh:1},'SF':{l:'犠飛',s:'犠飛',sf:1},'DP':{l:'併殺',s:'併',ab:1}};
 const RUNK=[['SB','盗塁',1],['CS','盗塁死',0],['WP','暴投',1],['PB','捕逸',1],['BK','ボーク',1],['PO','牽制死',0],['OA','走塁死',0],['EA','失策で進塁',1],['ADV','その他の進塁',1]];
 const KEY='yakyuScorePitch.v1';
-let S={team:'KJB',players:[],rosterAt:0,games:{},limit:70};
+let S={team:'マイチーム',players:[],rosterAt:0,games:{},limit:70};
 try{const t=localStorage.getItem(KEY);if(t)S=Object.assign(S,JSON.parse(t))}catch(e){}
 const U={tab:'games',view:'list',gid:null,draft:null,sheet:null,statSide:'bat',statGame:'all',sort:{bat:['avg',-1],pit:['era',1]}};
 const $=id=>document.getElementById(id);
